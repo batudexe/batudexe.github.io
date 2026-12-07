@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BATO Games Studio</title>
+<meta name="description" content="BATO Games Studio — Cats vs Carbs: Yemek İsyanı oyununun geliştiricisi.">
+<link rel="icon" href="simge.png">
+<style>
+:root{--bg:#1d140d;--card:#2b1e13;--fg:#f8ecd8;--mut:#cdb898;--gold:#f2b434;--line:#4a3420}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding-inline:16px;padding-block:32px 48px;display:flex;flex-direction:column;gap:32px}
+header{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+header img{width:min(260px,70%);height:auto}
+header p{margin:0;color:var(--mut)}
+.game{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.game>img{display:block;width:100%;height:auto}
+.body{padding:20px;display:flex;flex-direction:column;gap:12px}
+.title{display:flex;align-items:center;gap:12px}
+.title img{width:56px;height:56px;border-radius:12px}
+h1,h2{margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:24px}
+.sub{color:var(--mut);font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid var(--line);color:var(--fg)}
+.btn.gold{background:var(--gold);color:#2a1a0e;border-color:var(--gold)}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;color:var(--mut);font-size:14px}
+footer a{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.webp" alt="BATO Games Studio">
+    <p>Küçük bir bağımsız oyun stüdyosu · A tiny indie game studio</p>
+  </header>
+
+  <section class="game">
+    <img src="tanitim.png" alt="Cats vs Carbs: Yemek İsyanı" width="1024" height="500">
+    <div class="body">
+      <div class="title">
+        <img src="simge.png" alt="">
+        <div>
+          <h1>Cats vs Carbs: Yemek İsyanı</h1>
+          <div class="sub">Cats vs Carbs: Food Riot · Android</div>
+        </div>
+      </div>
+      <p>Yemekler canlandı, kediler savaşta! Mutfak eşyalarıyla donanmış kedileri yerleştir, 4 dünyada 20 bölüm boyunca yemek isyanını durdur, boss savaşlarını kazan ve Açık Büfe'de rekorunu kır.</p>
+      <p class="sub">The food came alive and the cats are fighting back! A cozy tower defense game with 20 levels, 4 worlds, boss battles and an endless mode.</p>
+      <div class="btns">
+        <a class="btn gold" href="https://play.google.com/store/apps/details?id=com.catsvscarbs.yemekisyani">Google Play</a>
+        <a class="btn" href="gizlilik.html">Gizlilik Politikası</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="https://www.instagram.com/catsvscarbs_official/">Instagram</a>
+    <a href="https://www.tiktok.com/@catsvscarbs_official">TikTok</a>
+    <a href="https://x.com/CatsVsCarbs">X</a>
+    <span>© 2026 BATO Games Studio</span>
+  </footer>
+</div>
+</body>
+</html>
